@@ -1,5 +1,15 @@
 {
   "name": "header group",
   "type": "header",
-  "section": {}
+  "sections": {
+    "main": {
+      "type": "header",
+      "settings": {}
+    },
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "setting": {}
+    }
+  },
+  "order": ["announcement-bar", "main"]
 }

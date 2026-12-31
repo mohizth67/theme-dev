@@ -7,8 +7,10 @@
     {{content_for_header}}
   </head>
   <body>
-    <header><p>our store name</p></header>
+    <header>    {% sections "header-group" %}
+</header>
     <main>{{content_for_layout}}</main>
-    <footer><p>abcd</p></footer>
+    <footer>    {% sections "footer-group" %}
+</footer>
   </body>
 </html>
