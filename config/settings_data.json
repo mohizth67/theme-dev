@@ -1,0 +1,18 @@
+{
+  "current": {
+    "page_width": 1000,
+    "page_padding": 16,
+    "page_padding_desktop": 70,
+    "body_font": "inter_n4",
+    "heading_font": "helvetica_n4"
+  },
+  "presets": {
+    "default": {
+      "page_width": 1000,
+      "page_padding": 16,
+      "page_padding_desktop": 70,
+      "body_font": "inter_n4",
+      "heading_font": "helvetica_n4"
+    }
+  }
+}

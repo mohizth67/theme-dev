@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "name": "Layout",
+    "settings": [
+      {
+        "type": "header",
+        "content": "page width"
+      },
+      {
+        "type": "range",
+        "id": "page_width",
+        "label": "page width",
+        "min": 1000,
+        "max": 2000,
+        "step": 40,
+        "unit": "px",
+        "default": 1000
+      },
+      {
+        "type": "header",
+        "content": "page padding"
+      },
+      {
+        "type": "range",
+        "id": "page_padding",
+        "label": "page padding mobile",
+        "min": 0,
+        "max": 50,
+        "step": 2,
+        "unit": "px",
+        "default": 16
+      },
+      {
+        "type": "range",
+        "id": "page_padding_desktop",
+        "label": "page padding desktop",
+        "min": 0,
+        "max": 100,
+        "step": 2,
+        "unit": "px",
+        "default": 70
+      }
+    ]
+  },
+  {
+    "name": "Typeography",
+    "settings": [
+      {
+        "type": "font_picker",
+        "id": "body_font",
+        "label": "body font",
+        "default": "inter_n4"
+      },
+      {
+        "type": "font_picker",
+        "id": "heading_font",
+        "label": "Heading font",
+        "default": "helvetica_n4"
+      }
+    ]
+  }
+]

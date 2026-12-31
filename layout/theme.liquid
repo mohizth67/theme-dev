@@ -4,9 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    {% render 'theme-variable' %}
     {{content_for_header}}
   </head>
   <body>
+    
     <header>    {% sections "header-group" %}
 </header>
     <main>{{content_for_layout}}</main>
